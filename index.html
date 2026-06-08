@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shourya Jaiswal – Frontend Developer & UI/UX Designer based in Nagpur, Maharashtra." />
+  <meta name="keywords" content="Shourya Jaiswal, Frontend Developer, UI/UX Designer, Portfolio, Nagpur" />
+  <meta name="author" content="Shourya Jaiswal" />
+  <title>Shourya Jaiswal — Frontend Developer & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <div class="loader-text">
+        <span class="loader-name">SJ</span>
+        <span class="loader-subtitle">Loading Experience</span>
+      </div>
+      <div class="loader-progress">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <span class="loader-percent" id="loaderPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">SJ</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-up">
+        <span class="eyebrow-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up delay-1">
+        <span class="name-line">Shourya</span>
+        <span class="name-line italic">Jaiswal</span>
+      </h1>
+      <div class="hero-typing reveal-up delay-2">
+        <span class="typing-prefix">I craft </span>
+        <span class="typing-target" id="typingTarget"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-tagline reveal-up delay-3">
+        Frontend Developer &amp; UI/UX Designer building digital experiences<br class="br-desktop" /> that live at the intersection of beauty and function.
+      </p>
+      <div class="hero-actions reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="Shourya DT.pdf" class="btn btn-ghost" download>
+          <svg viewBox="0 0 24 24"><path d="M12 15V3m0 12-4-4m4 4 4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+          <span>Download CV</span>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Contact Me</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal-left">
+        <span class="label-num">01</span>
+        <span class="label-text">About Me</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left delay-1">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">
+    <img src="me.jpg.png" alt="Shourya" class="profile-image">
+
+    <div class="placeholder-ring ring-1"></div>
+    <div class="placeholder-ring ring-2"></div>
+</div>
+            </div>
+            <div class="about-badge">
+              <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+              Open to Work
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right delay-1">
+          <h2 class="section-title">Crafting Digital<br /><em>Experiences</em> that Matter</h2>
+          <p class="about-body">
+            I'm a Computer Science student from Nagpur with a rare blend of technical precision and creative instinct. My journey began with a Diploma in CSE and has evolved into a deep passion for frontend development, AI technologies, and visual design.
+          </p>
+          <p class="about-body">
+            During my internship at Widesoftech Pvt. Ltd., I built responsive interfaces from the ground up — learning that great design isn't just how something looks, but how it <em>feels</em> to use. Today, I'm pursuing my B.Tech while expanding into graphic design, branding, and content creation.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-label">Month Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="15">0</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="8">0</span>
+              <span class="stat-label">Skills Mastered</span>
+            </div>
+          </div>
+          <div class="about-tags">
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">Frontend Dev</span>
+            <span class="tag">Branding</span>
+            <span class="tag">Content Creation</span>
+            <span class="tag">AI Enthusiast</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">02</span>
+        <span class="label-text">Skills</span>
+      </div>
+      <h2 class="section-title centered reveal-up delay-1">Tools of the <em>Trade</em></h2>
+      <p class="section-sub reveal-up delay-2">A curated set of technologies and disciplines I work with to bring ideas to life.</p>
+
+      <div class="skills-grid">
+        <!-- Design -->
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3>Design</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>UI/UX Design</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Figma</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Canva</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Social Media Creatives</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Development -->
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Development</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML / CSS</span><span>92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Python</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Java / Adv Java</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>C / C++</span><span>68%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="68"></div></div>
+            </div>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Tools & Systems</h3>
+          </div>
+          
+            <div class="skill-item">
+              <div class="skill-info"><span>Image & Video Editing</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Trello / Notion</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Basic Networking</span><span>60%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Tags Cloud -->
+      <div class="skill-tags-wrap reveal-up delay-4">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag highlight">CSS3</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag highlight">Figma</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag highlight">Canva</span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">Trello</span>
+        <span class="skill-tag highlight">UI/UX</span>
+        <span class="skill-tag">Notion</span>
+        <span class="skill-tag">Google Sheets</span>
+        <span class="skill-tag highlight">Responsive Design</span>
+        <span class="skill-tag">Windows 10/11</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label reveal-left">
+        <span class="label-num">03</span>
+        <span class="label-text">Experience & Education</span>
+      </div>
+      <h2 class="section-title reveal-left delay-1">My <em>Journey</em></h2>
+      <div class="timeline">
+        <!-- Current -->
+        <div class="timeline-item reveal-right delay-1">
+          <div class="timeline-marker">
+            <div class="marker-dot active"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-top">
+              <span class="card-date">2025 – 2028</span>
+              <span class="card-type edu">Education</span>
+            </div>
+            <h3 class="card-title">Bachelor of Engineering in CSE</h3>
+            <p class="card-company">Wainganaga College of Engineering &amp; Management</p>
+            <p class="card-desc">Currently pursuing B.Tech in Computer Science Engineering with a growing focus on AI technologies, graphic design, and modern digital experiences. Passionate about content creation, branding, and frontend development.</p>
+            <div class="card-tags">
+              <span>AI/ML</span><span>Frontend</span><span>Branding</span><span>Graphic Design</span>
+            </div>
+          </div>
+        </div>
+        <!-- Diploma -->
+        <div class="timeline-item reveal-right delay-3">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-top">
+              <span class="card-date">2023 – 2025</span>
+              <span class="card-type edu">Education</span>
+            </div>
+            <h3 class="card-title">Diploma in Computer Science Engineering</h3>
+            <p class="card-company">JD College of Engineering &amp; Management</p>
+            <p class="card-desc">Completed Diploma in CSE with knowledge of programming and technologies including HTML, CSS, JavaScript, Python, Trello, Notion, Google Sheets, and Java. Developed problem-solving skills alongside an interest in creative design and digital experiences.</p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>Python</span><span>Java</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <!-- Internship -->
+        <div class="timeline-item reveal-left delay-2">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="card-top">
+              <span class="card-date">Summer 2023</span>
+              <span class="card-type work">Internship</span>
+            </div>
+            <h3 class="card-title">Frontend Developer Intern</h3>
+            <p class="card-company">Widesoftech Pvt. Ltd., Nagpur</p>
+            <p class="card-desc">Gained hands-on experience in frontend development, responsive web design, and user-friendly interface creation. Explored creative design concepts and visual aesthetics to craft engaging digital experiences.</p>
+            <div class="card-tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>Responsive Design</span><span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">04</span>
+        <span class="label-text">Projects</span>
+      </div>
+      <h2 class="section-title centered reveal-up delay-1">Featured <em>Work</em></h2>
+      <p class="section-sub reveal-up delay-2">A selection of projects that demonstrate my range across development and design.</p>
+
+      <div class="project-filters reveal-up delay-3">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal-up delay-1" data-category="fullstack">
+          <div class="project-image">
+            <div class="project-img-placeholder p1">
+              <img src="sr.jpg" alt="Srijan Residency">
+              <div class="proj-icon">&#9674;</div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://shourya571.github.io/property-management/home.html" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Preview
+              </a>
+              <a href="https://github.com/shourya571/property-management" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">Full Stack</span>
+              <span class="proj-year">2023</span>
+            </div>
+            <h3 class="proj-title">Property Inventory System</h3>
+            <p class="proj-desc">Property Inventory Management System built using HTML, CSS, and JavaScript for the frontend, with Python Flask as the backend framework and MySQL for database management.It records with a responsive and user-friendly interface.
+</p>
+            <div class="proj-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python Flask</span><span>MySql</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2" data-category="design">
+          <div class="project-image">
+            <div class="project-img-placeholder p2">
+              <img src="Untitled design.jpg" alt="kiran jewels">
+              <div class="proj-icon">&#9670;</div>
+            </div>
+            <div class="project-overlay">
+              <a href="[https://www.figma.com/design/QdL833pFMGYsusUMyeZMES/Kiran-jewels?node-id=0-1&t=wlXi6B58CUDtAss3-1]" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Design
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">UI/UX Design</span>
+              <span class="proj-year">2026</span>
+            </div>
+            <h3 class="proj-title">Jewel shop App Design</h3>
+            <p class="proj-desc">Complete visual identity design for a startup — including logo, color system, typography, and brand guidelines created using Figma.</p>
+            <div class="proj-tech">
+              <span>Figma</span><span>Branding</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3" data-category="frontend">
+          <div class="project-image">
+            <div class="project-img-placeholder p3">
+              <img src="pdd.jpg" alt="Portfolio dashboard">
+              <div class="proj-icon">&#9671;</div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Preview
+              </a>
+              <a href="#" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">Frontend Development</span>
+              <span class="proj-year">2024</span>
+            </div>
+            <h3 class="proj-title">Interactive Portfolio Dashboard</h3>
+            <p class="proj-desc">A data-driven portfolio dashboard with real-time filters, animated charts, and a clean admin interface — designed for creative professionals to showcase metrics and case studies.</p>
+            <div class="proj-tech">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2" data-category="design">
+          <div class="project-image">
+            <div class="project-img-placeholder p4">
+              <img src="ss.jpg" alt="Sort">
+              <div class="proj-icon">&#9672;</div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://shourya571.github.io/SortmyScene/" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Design
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">Frontend Development</span>
+              <span class="proj-year">2026</span>
+            </div>
+            <h3 class="proj-title">Landing Page</h3>
+            <p class="proj-desc">Landing page using HTML,CSS for SortMyScene.</p>
+            <div class="proj-tech">
+              <span>HTML</span><span>CSS</span><span>Mobile UI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3" data-category="fullstack">
+          <div class="project-image">
+            <div class="project-img-placeholder p5">
+              <img src="ex.jpg" alt="expense">
+              <div class="proj-icon">&#9673;</div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://expense-tracker-ex69.vercel.app/" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Preview
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">Full Stack</span>
+              <span class="proj-year">2025</span>
+            </div>
+            <h3 class="proj-title">Expense Tracker</h3>
+            <p class="proj-desc">Developed a responsive Expense Tracker using React and Tailwind CSS to help users monitor income, expenses, and overall balance. Features include transaction management, real-time calculations, and an intuitive user interface designed for a seamless user experience..</p>
+            <div class="proj-tech">
+              <span>React.js</span><span>Tailwind CSS</span><span>HTML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-4" data-category="design">
+          <div class="project-image">
+            <div class="project-img-placeholder p6">
+              <img src="lo.jpg" alt="royal">
+              <div class="proj-icon">&#9669;</div>
+            </div>
+            <!-- <div class="project-overlay">
+              <a href="#" class="proj-link">
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Work
+              </a>
+            </div> -->
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="proj-cat">Freelancing Project</span>
+              <span class="proj-year">2024</span>
+            </div>
+            <h3 class="proj-title">For Footwear Shop</h3>
+            <p class="proj-desc">Freelance branding and content creation project for a footwear store. Designed social media posts, promotional creatives, and marketing materials using Canva and Figma, along with video editing to improve brand visibility and audience engagement.</p>
+            <div class="proj-tech">
+              <span>Canva/Figma</span><span>Video Editing</span><span>Social Media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROCESS ─── -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">05</span>
+        <span class="label-text">My Process</span>
+      </div>
+      <h2 class="section-title centered reveal-up delay-1">How I <em>Work</em></h2>
+      <div class="process-steps">
+        <div class="process-step reveal-up delay-1">
+          <div class="step-num">01</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>Research</h3>
+          <p>Understanding the problem space, user needs, and market context before touching any design tool.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal-up delay-2">
+          <div class="step-num">02</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3>Strategy</h3>
+          <p>Defining the approach — content hierarchy, user flows, and the overall architecture of the solution.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal-up delay-3">
+          <div class="step-num">03</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Design</h3>
+          <p>Wireframing, prototyping, and visual design — where aesthetics meet function to create memorable experiences.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal-up delay-4">
+          <div class="step-num">04</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>Build & Test</h3>
+          <p>Developing with clean, semantic code, followed by rigorous testing across devices and browsers.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="process-step reveal-up delay-5">
+          <div class="step-num">05</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Launch</h3>
+          <p>Deploying polished, optimized final product and iterating based on real-world feedback and analytics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">06</span>
+        <span class="label-text">Testimonials</span>
+      </div>
+      <h2 class="section-title centered reveal-up delay-1">What People <em>Say</em></h2>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Shourya brought a unique creative energy to our team. His ability to translate design ideas into clean, working code is impressive for someone so early in his career. The interfaces he built were polished, modern, and exactly what our clients needed.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RK</div>
+              <div class="testi-info">
+                <span class="testi-name">Ravi Kulkarni</span>
+                <span class="testi-role">Senior Developer, Widesoftech Pvt. Ltd.</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Working with Shourya on our brand identity was a fantastic experience. He grasped our vision quickly and delivered a cohesive visual system that elevated our entire online presence. His attention to detail is exceptional.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PM</div>
+              <div class="testi-info">
+                <span class="testi-name">Priya Mehta</span>
+                <span class="testi-role">Founder, Creative Studio (Freelance Client)</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Shourya is one of those rare students who understands both the technical and creative sides of digital design. His projects consistently stand out, and his work ethic is unmatched. I'm confident he'll go far in this industry.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AS</div>
+              <div class="testi-info">
+                <span class="testi-name">Prof. A. Sharma</span>
+                <span class="testi-role">Faculty, CSE Department — JD College</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn prev" id="testiPrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="testi-dots" id="testiDots">
+            <span class="testi-dot active"></span>
+            <span class="testi-dot"></span>
+            <span class="testi-dot"></span>
+          </div>
+          <button class="testi-btn next" id="testiNext" aria-label="Next">
+            <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESUME ─── -->
+  <section class="resume-section section" id="resume">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">07</span>
+        <span class="label-text">Resume</span>
+      </div>
+      <div class="resume-card reveal-up delay-1">
+        <div class="resume-left">
+          <h2>Ready to <em>Connect?</em></h2>
+          <p>Download my resume for a full overview of my education, skills, projects, and work experience. Let's build something great together.</p>
+          <a href="resume.pdf" class="btn btn-primary" download>
+            <svg viewBox="0 0 24 24"><path d="M12 15V3m0 12-4-4m4 4 4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+            Download Resume
+          </a>
+        </div>
+        <div class="resume-right">
+          <div class="resume-preview">
+            <div class="rp-header">
+              <div class="rp-name">SHOURYA JAISWAL</div>
+              <div class="rp-title">Frontend Developer & UI/UX Designer</div>
+            </div>
+            <div class="rp-lines">
+              <div class="rp-line l80"></div>
+              <div class="rp-line l60"></div>
+              <div class="rp-line l90"></div>
+              <div class="rp-line l50"></div>
+              <div class="rp-section-title"></div>
+              <div class="rp-line l70"></div>
+              <div class="rp-line l85"></div>
+              <div class="rp-line l65"></div>
+              <div class="rp-section-title"></div>
+              <div class="rp-line l75"></div>
+              <div class="rp-line l55"></div>
+              <div class="rp-line l80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">08</span>
+        <span class="label-text">Contact</span>
+      </div>
+      <h2 class="section-title centered reveal-up delay-1">Let's <em>Create</em> Together</h2>
+      <p class="section-sub reveal-up delay-2">Have a project in mind or want to discuss opportunities? I'd love to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left delay-2">
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.58a16 16 0 0 0 6 6l.87-.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.5 16v.92z"/></svg>
+            </div>
+            <div class="ci-text">
+              <span class="ci-label">Phone</span>
+              <a href="tel:+918788151300" class="ci-value">+91 878 815 1300</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="ci-text">
+              <span class="ci-label">Email</span>
+              <a href="mailto:jaiswalshourya42@gmail.com" class="ci-value">jaiswalshourya42@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="ci-text">
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Nagpur, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/shourya-jaiswal-64a767346/" class="social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/shourya571" class="social-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+        
+            <a href="https://www.instagram.com/_unfilteredshhh?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right delay-2">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfName">Your Name</label>
+                <input type="text" id="cfName" name="name" placeholder="Your Name" required />
+                <span class="form-error" id="nameError">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="cfEmail">Email Address</label>
+                <input type="email" id="cfEmail" name="email" placeholder="Your Email" required />
+                <span class="form-error" id="emailError">Please enter a valid email.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cfSubject">Subject</label>
+              <input type="text" id="cfSubject" name="subject" placeholder="Project Inquiry / Collaboration" required />
+              <span class="form-error" id="subjectError">Please enter a subject.</span>
+            </div>
+            <div class="form-group">
+              <label for="cfMessage">Message</label>
+              <textarea id="cfMessage" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+              <span class="form-error" id="messageError">Please enter your message.</span>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              <span class="submit-text">Send Message</span>
+              <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Message sent successfully! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">SJ<span class="footer-logo-dot">.</span></div>
+          <p class="footer-tagline">Building digital experiences<br />that leave an impression.</p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <a href="mailto:jaiswalshourya42@gmail.com">jaiswalshourya42@gmail.com</a>
+          <a href="tel:+918788151300">+91 878 815 1300</a>
+          <span>Nagpur, Maharashtra, India</span>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/shourya-jaiswal-64a767346/" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/shourya571" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="https://www.instagram.com/_unfilteredshhh?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Shourya Jaiswal. All rights reserved.</span>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
